@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Smart Todo App</h1>
+
+    <div class="input-box">
+        <input id="taskInput" placeholder="Enter your task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+
+    <div class="buttons">
+        <button onclick="showAll()">All</button>
+        <button onclick="showPending()">Pending</button>
+        <button onclick="showCompleted()">Completed</button>
+        <button onclick="darkMode()">🌙</button>
+    </div>
+
+
+    <ul id="taskList"></ul>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
